@@ -1,0 +1,102 @@
+.banner {
+  &__wrap {
+    @include d-flex(row, center, unset, 24);
+    padding: 0 32px;
+
+    @include media (900) {
+      @include d-flex (column-reverse, center, center, 24);
+      padding: 0;
+    }
+  }
+
+  &__content {
+    padding: 100px 0 100px 0;
+    @include d-flex(column, unset, unset, 32);
+    width: 50%;
+    height: 100%;
+
+    @include media (900) {
+      width: 100%;
+      padding: 40px 0 40px 0;
+    }
+  }
+
+  &__title {
+    font-weight: 400;
+    font-size: 48px;
+    line-height: 117%;
+    letter-spacing: -0.02em;
+    color: $primary-black;
+
+    @include media (1150) {
+      font-size: 36px;
+    }
+
+    @include media (900) {
+      font-size: 32px;
+    }
+  }
+
+  &__bold-text {
+    font-weight: 800;
+  }
+  &__title-text--mod {
+    font-weight: 800;
+    -webkit-text-stroke: 2px $primary-black;
+    color: white;
+  }
+
+  &__subtitle {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    letter-spacing: 0.02em;
+    color: $zinc-500;
+  }
+
+  &__icons {
+    @include d-flex(row, unset, unset, 32);
+  }
+
+  &__icon {
+    @include d-flex (row, center, center, 0);
+    border: 2px solid $primary-black;
+    border-radius: 4px;
+    width: 56px;
+    height: 56px;
+    transition: all 0.3s ease-in-out;
+
+    &:hover {
+      background-color: $primary-black;
+    }
+
+    @include media (900) {
+      width: 48px;
+      height: 48px;
+    }
+  }
+
+  &__icon svg path {
+    transition: all 0.3s ease-in-out;
+  }
+  &__icon:hover svg path {
+    fill: $primary-white;
+  }
+
+  &__img {
+    width: 50%;
+    @include media (900) {
+      width: 60%;
+    }
+    @include media (680) {
+      width: 80%;
+    }
+    @include media (460) {
+      width: 100%;
+    }
+    img {
+      width: 100%;
+      border-bottom: 3px solid $primary-black;
+    }
+  }
+}

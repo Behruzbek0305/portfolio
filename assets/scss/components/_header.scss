@@ -1,0 +1,82 @@
+.header {
+  padding: 24px 0px 24px 0px;
+  
+  &__wrap {
+    padding: 0 32px;
+    @include d-flex(row, center, space-between, 0);
+    @include media (600) {
+      padding: 0;
+    }
+  }
+
+  &__nav {
+    @include d-flex(row, center, unset, 32);
+
+    @include media (1100) {
+      gap: 24px ;
+    }
+    @include media (1024) {
+      display: none;
+    }
+  }
+
+  &__nav-item {
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 120%;
+    letter-spacing: -0.02em;
+    text-transform: capitalize;
+    color: $primary-black;
+    transition: all .3s ease-in-out;
+    -webkit-text-stroke: 1px $primary-black;
+
+    &:hover {
+        color: $primary-white;
+    }
+  }
+
+  &__buttons {
+    @include d-flex (row, center, unset, 32);
+  }
+
+  &__button {
+    @include d-flex(row, center, center, 8);
+    border-radius: 4px;
+    padding: 16px 20px;
+    width: 153px;
+    height: 56px;
+    background: $primary-black;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 120%;
+    letter-spacing: 0.02em;
+    color: $primary-white;
+    border: 1px solid $primary-black;
+    transition: all 0.3s ease-in-out;
+
+    &:hover {
+      background-color: transparent;
+      color: $primary-black;
+    }
+
+    @include media (600) {
+      display: none;
+    }
+    
+  }
+   &__button svg path {
+    transition: all .3s ease-in-out;
+  }
+
+  &__button:hover svg path {
+    stroke: $primary-black;
+  }
+
+  &__menu {
+    display: none;
+
+    @include media (1024) {
+      display: block;
+    }
+  }
+}

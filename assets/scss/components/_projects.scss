@@ -1,0 +1,122 @@
+.projects {
+  background: $primary-black;
+  padding: 60px 0 60px 0;
+  &__wrap {
+    @include d-flex(column, unset, unset, 24);
+  }
+
+  &__title {
+    @include d-flex(row, center, center, 0);
+    font-weight: 400;
+    font-size: 48px;
+    line-height: 117%;
+    letter-spacing: -0.02em;
+    color: $primary-white;
+    span {
+      font-weight: 800;
+    }
+
+    @include media(600) {
+      font-size: 32px
+    }
+  }
+
+  &__cards {
+    @include d-flex(column, unset, unset, 24);
+
+    @include media(900) {
+      @include d-flex(column, unset, unset, 24);
+    }
+  }
+
+  &__card {
+    @include d-flex(row, center, unset, 40);
+    width: 100%;
+
+    @include media(900) {
+      @include d-flex(column, center, unset, 24);
+    }
+  }
+  &__card-reverse {
+    @include media(900) {
+      @include d-flex(column-reverse, center, unset, 24);
+    }
+  }
+  &__card-img {
+    width: 50%;
+
+    @include media(900) {
+      width: 80%;
+    }
+    @include media(600) {
+      width: 100%;
+    }
+
+    img {
+      width: 100%;
+    }
+  }
+
+  &__card-content {
+    @include d-flex(column, unset, unset, 28);
+    width: 50%;
+
+    @include media(1100) {
+      @include d-flex(column, unset, unset, 20);
+    }
+    @include media(1024) {
+      @include d-flex(column, unset, unset, 20);
+    }
+
+    @include media(900) {
+      width: 100%;
+    }
+    
+  }
+
+  &__card-number {
+    font-weight: 800;
+    font-size: 48px;
+    line-height: 117%;
+    letter-spacing: -0.02em;
+    color: $primary-white;
+
+    @include media(1024) {
+      font-size: 32px;
+    }
+    @include media(600) {
+      font-size: 28px
+    }
+    @include media(450) {
+      font-size: 24px
+    }
+  }
+
+  &__card-title {
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 125%;
+    letter-spacing: -0.02em;
+    color: $primary-white;
+
+    @include media(1024) {
+      font-size: 28px;
+    }
+
+    @include media(600) {
+      font-size: 24px
+    }
+
+    @include media(450) {
+      font-size: 20px
+    }
+  }
+
+  &__card-subtitle {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    letter-spacing: 0.02em;
+    color: $zinc-500;
+  }
+}

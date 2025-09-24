@@ -1,0 +1,80 @@
+.experience {
+  background: $primary-black;
+  &__wrap {
+    @include d-flex(column, unset, unset, 24);
+    padding: 60px 0 60px 0;
+  }
+
+  &__title {
+    @include d-flex(row, center, center, 0);
+    font-weight: 400;
+    font-size: 48px;
+    line-height: 117%;
+    letter-spacing: -0.02em;
+    color: $primary-white;
+    span {
+      font-weight: 800;
+    }
+
+    @include media (768) {
+        font-size: 28px;
+    }
+  }
+
+  &__cards {
+    @include d-flex(column, unset, unset, 32);
+    width: 100%;
+  }
+
+  &__card {
+    @include d-flex(column, unset, unset, 32);
+    border: 1px solid $zinc-500;
+    border-radius: 10px;
+    padding: 24px;
+    width: 100%;
+    transition: all .3s ease-in-out;
+
+    &:hover {
+        background: $zinc-800;
+    }
+  }
+
+  &__card-title {
+    @include d-flex(row, unset, space-between, 0);
+
+    @include media (768) {
+        @include d-flex(column, unset, unset, 30);
+                
+    }
+  }
+
+  &__card-left {
+    @include d-flex(row, center, unset, 30);
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 117%;
+    letter-spacing: -0.02em;
+    color: $primary-white;
+
+    @include media (768) {
+        font-size: 20px;        
+    }
+  }
+
+  &__card-right {
+    @include d-flex(row, center, unset, 0);
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 125%;
+    letter-spacing: -0.02em;
+    color: $zinc-300;
+  }
+
+  &__card-subtitle {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    letter-spacing: 0.02em;
+    color: $zinc-300;
+  }
+}

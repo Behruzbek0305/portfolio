@@ -1,0 +1,20 @@
+.footer {
+  background-color: $primary-black;
+  padding: 24px 0 24px 0;
+  &__wrap {
+    @include d-flex(row, center, space-between, 24);
+  }
+
+  &__copyright {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 125%;
+    letter-spacing: -0.02em;
+    text-align: right;
+    color: $primary-white;
+
+    @include media (500) {
+        font-size: 12px;
+    }
+  }
+}
